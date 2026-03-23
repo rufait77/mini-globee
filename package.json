@@ -1,0 +1,17 @@
+{
+    "name": "mini-globee",
+    "version": "0.1.0",
+    "private": true,
+    "workspaces": [
+        "apps/*"
+    ],
+    "scripts": {
+        "dev": "turbo dev",
+        "build": "turbo build",
+        "start": "turbo start",
+        "lint": "turbo lint"
+    },
+    "devDependencies": {
+        "turbo": "^1.10.5"
+    }
+}

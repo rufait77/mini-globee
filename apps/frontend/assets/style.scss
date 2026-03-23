@@ -1,0 +1,41 @@
+/**
+ * GLOBAL STYLES
+ * Matches Globee's assets/style.scss structure
+ */
+
+// Tailwind directives
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// ─────── Base Styles ───────
+body {
+    @apply text-gray-800 bg-white;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+// ─────── Page Transitions (same as Globee) ───────
+.page-enter-active,
+.page-leave-active {
+    transition: opacity 0.2s ease;
+}
+
+.page-enter-from,
+.page-leave-to {
+    opacity: 0;
+}
+
+// ─────── Utility Classes ───────
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+// ─────── Section Container ───────
+.section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
